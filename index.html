@@ -1897,7 +1897,7 @@
       if(window.daum && window.daum.Postcode){ if(cb) cb(); return; }
       if(loadDaum._s){ if(cb) loadDaum._s.addEventListener('load', cb); return; }
       const s = document.createElement('script');
-      s.src = 'https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js';
+      s.src = 'https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js';
       s.async = true;
       if(cb) s.onload = cb;
       document.head.appendChild(s);
